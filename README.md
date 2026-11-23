@@ -4,7 +4,7 @@ M.S. Computer Engineering at Northwestern, Sep 2026 – Dec 2027. Before that, a
 
 My undergraduate thesis trained a DQN for C-V2X congestion control. The trained policy relied mainly on vehicle density, so I turned it into a plain density-based rule. It held a 90% packet delivery target up to 200 vehicles/km, where the ETSI standard dropped below it at about 175. Outside class I build small things end to end and then have to run them. One is a bot a fan account paid me to run. Another is an Android app I handed to strangers through a blog post.
 
-**Looking for a Summer 2027 internship in the US.** F-1 student, work-authorized through pre-completion OPT, so no employer sponsorship is required.
+**Looking for a Summer 2027 internship in the US.** F-1 student, eligible to work through CPT or pre-completion OPT, so no employer sponsorship is required.
 
 ### Projects
 
