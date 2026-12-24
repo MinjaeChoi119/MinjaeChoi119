@@ -17,6 +17,7 @@ My undergraduate thesis trained a DQN for C-V2X congestion control. The trained 
 | [In-Game Brightness Study](https://github.com/MinjaeChoi119/In-Game-Brightness-Control-User-Experience-Study) | Controlled study (n=28) of four in-game brightness controls, with the randomized web instrument and the results. | HTML, Google Apps Script |
 | [Heat-Map](https://github.com/MinjaeChoi119/Heat-Map) | Interpolating a coarse sensor grid and mapping it onto a cylinder, seam included. From an OFDR battery-temperature practicum at OSTA Lab. | Python, NumPy, SciPy, Matplotlib |
 | [Road Heating Design](https://github.com/MinjaeChoi119/Efficient-Road-Heating-System-Design) | COMSOL study of four road-heating cable layouts, each packed until the whole road surface reaches 4 °C, then compared on cable per square metre. | COMSOL Multiphysics |
+| [Digital Door Lock](https://github.com/MinjaeChoi119/Digital-Door-Lock) | 4-digit door lock from a 2019 logic design course, team of 2. I did the circuit design. It uses only basic gate and flip-flop chips, and the numbers move between 4 layouts so that watching the buttons does not give away the password. | Logic gates, flip-flops |
 
 ### Not public
 
@@ -26,7 +27,7 @@ Course projects stay private under academic policy. Happy to walk through it.
 
 ### Tools
 
-`C` `Python` `MATLAB` · `Linux` `Git` `AWS` · `NumPy` `SciPy` `pandas` `Matplotlib` `scikit-learn` `librosa` `Kivy` `BeautifulSoup`
+`C` `Python` `MATLAB` · `Linux` `Git` `AWS` `Docker` · `SPICE` `CATIA` `COMSOL` · `NumPy` `SciPy` `pandas` `Matplotlib` `scikit-learn` `librosa` `Kivy` `BeautifulSoup`
 
 ### Contact
 
